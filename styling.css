@@ -1,0 +1,183 @@
+body{
+    margin: 0%;
+    background-image: linear-gradient(rgb(17, 17, 17) 40%,rgb(6, 5, 5));
+    background-attachment: fixed;
+}
+.heading{
+    display: inline-block;
+    color: white;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+
+}
+#logo{
+    height: 60px;
+    width: 60px;
+    background-image: url('reel.png');
+    border:2px solid black;
+    display: inline-block;
+    border-radius: 50%;
+    animation: reelRotate 5s ease-in-out 0.25s infinite normal;
+    margin-top: 10px;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    
+    
+}
+/*for animation*/
+@keyframes reelRotate{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+#navbar{
+    background-image: linear-gradient(rgb(241, 241, 6),rgb(252, 240, 6) ,rgb(239, 239, 7));
+    padding: 2px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-bottom: 10px;
+    
+
+    
+}
+a{
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+text-decoration: none;
+color:rgb(12, 12, 12);
+padding-right:20px;
+
+
+}
+#reel{
+    height: 50px;
+    width: 50px;
+    background-image: url(reel.png);
+}
+#navcontent{
+    
+    display: flex;
+
+}
+#content{
+    height: 200px;
+    width: 300px;
+    border: 2px solid rgb(244, 236, 236);
+    margin-top: 200px;
+    margin-left: auto;
+    margin-bottom: auto;
+    margin-right: auto;
+    color: rgb(185, 176, 176);
+    padding:20px;
+    display: flex;
+    flex-direction: column;
+
+    
+
+}
+#para{
+    display: inline-block;
+    align-items: center;
+    animation: reelRotate 1s ease-in-out 0.1s 1 normal;
+
+
+}
+img{
+    display: inline;
+    align-self: center;
+    animation: reelRotate 10s ease-in-out 0s infinite normal;
+
+    
+}
+button{
+    border: 0px;
+    background-image: linear-gradient(rgb(189, 240, 7),rgb(252, 240, 6) ,rgb(220, 240, 4));
+}
+.footer{
+    margin-top: 200px;
+    height: 100px;
+    width: 100%;
+    color:white;
+    border-top: 1px solid rgb(244, 236, 236);
+    text-align: center;
+    background-color: rgb(21, 21, 21);
+}
+#search{
+    display: flex;
+    
+}
+input{
+    width: 100%;
+    margin-left: 20px;
+
+}
+button{
+margin-left: 5px;
+margin-right: 20px;
+}
+/*new css for movies page after enter*/
+
+.subhead{
+    color: white;
+    font-family: rockwell;
+}
+
+
+
+/* this is completely related to movie content name section and image section*//*movies code*/
+.subhead{
+    display: inline-block;
+}
+.msw{
+   height: 260px;
+   width: 150px;
+
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+    background-image: linear-gradient(to right, #333 0%, #222 51%, #000 100%);
+    border:2px solid gray;
+    border-bottom-left-radius: 10%;
+    border-top-right-radius: 20%;
+
+    
+    
+
+
+}
+.mcon{
+    height: auto;
+    width: auto;
+   border: 0px solid white;
+
+   border-bottom: none;
+   padding-left:25px;
+
+
+}
+.imagcon{
+    display: block;
+    height: 200px;
+    width: 150px;
+    border: 2px solid white;
+    padding: 5px;
+
+
+}
+.mname{
+    height:50px;
+    width: 150px;
+    text-align: center;
+    color: white;
+    padding-right: 5px;
+
+    
+}
+
+/*to here it is related to the image of the movie and name of the */
